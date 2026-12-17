@@ -7,6 +7,8 @@ memory, disks, network, and AMD graphics, alongside a table of
 mounted file systems. It reads everything from `/proc` and
 sysfs — no root required and no external tools are shelled out to.
 
+![Task Manager](screenshot.png)
+
 ## Features
 
 **Processes** (refreshed on the interval set in Preferences —
