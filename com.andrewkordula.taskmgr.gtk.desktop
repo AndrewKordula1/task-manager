@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Task Manager
+Exec=taskmgr-gtk
+Icon=taskmgr-gtk
+Type=Application
+Categories=System;Monitor;
