@@ -1,3 +1,5 @@
+<p align="center"><img src="icons/hicolor/256x256/apps/taskmgr-gtk.png" width="128" alt="Task Manager"></p>
+
 # Task Manager
 
 A system monitor for Linux, written in Rust with GTK 4 and
