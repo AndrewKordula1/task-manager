@@ -223,10 +223,9 @@ running `taskmgr-gtk` from a terminal) to work.
 removes exactly what the installer put down (binary, this app's
 icon files, launcher entry) and prints a `Removed:` line for each.
 
-The app icon (a dark slate monitor card with a mint CPU graph and
-three colored process bars, on a transparent background) ships in
-the `icons/` directory in freedesktop hicolor layout, at seven
-sizes from 16 to 256 px. The app looks it up in the icon theme
+The app icon (a graph sheet on a green cover) ships in
+the `icons/` directory in freedesktop hicolor layout, at eight
+sizes from 16 to 512 px. `make_icon.py` regenerates the set. The app looks it up in the icon theme
 under the name `taskmgr-gtk` and uses it for the About dialog; if
 it is not installed, the app runs exactly the same, just without
 the icon.
